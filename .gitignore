@@ -1,0 +1,11 @@
+# Generated reports
+reports/*.txt
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# Backup files
+*.bak

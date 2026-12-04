@@ -1,0 +1,117 @@
+================================================================================
+                  LINUX SYSTEM HEALTH MONITOR - HEALTH REPORT
+================================================================================
+Report generated : 2026-12-03 15:49:24
+Report file      : HealthReport_2026-12-03_15-49-24.txt
+Tool version     : 2.0
+Config status    : Loaded from config/monitor.conf (6 thresholds)
+
+--------------------------------------------------------------------------------
+1. SYSTEM INFORMATION
+--------------------------------------------------------------------------------
+Hostname         : Ubuntu
+OS               : Ubuntu 26.04.1 LTS
+Kernel           : 7.0.0-44-generic
+Architecture     : x86_64
+Date & Time      : Thu Dec  3 03:49:21 PM UTC 2026
+Logged-in user   : zeeshan
+
+--------------------------------------------------------------------------------
+2. CPU STATISTICS
+--------------------------------------------------------------------------------
+CPU model        : Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+CPU cores        : 4
+CPU usage        : 5%
+Status           : NORMAL
+Thresholds       : warning at 70%, critical at 90%
+
+--------------------------------------------------------------------------------
+3. RAM STATISTICS
+--------------------------------------------------------------------------------
+Total RAM        : 3103 MB (3.0 GB)
+Used RAM         : 1473 MB (1.4 GB)
+Available RAM    : 1630 MB (1.6 GB)
+RAM usage        : 47%
+Status           : NORMAL
+Thresholds       : warning at 70%, critical at 90%
+
+--------------------------------------------------------------------------------
+4. DISK STATISTICS
+--------------------------------------------------------------------------------
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/sda2        31G  7.6G   22G  27% /
+
+Highest usage    : 27%
+Status           : NORMAL
+Thresholds       : warning at 70%, critical at 90%
+Note             : temporary filesystems (tmpfs, devtmpfs, squashfs,
+                   overlay) are excluded from this check.
+
+--------------------------------------------------------------------------------
+5. SYSTEM UPTIME
+--------------------------------------------------------------------------------
+Uptime           : up 49 minutes
+Meaning          : how long the computer has been running since the
+                   last boot.
+
+--------------------------------------------------------------------------------
+6. LAST BOOT INFORMATION
+--------------------------------------------------------------------------------
+Last boot        : 2026-12-03 15:00
+Source           : who -b
+
+--------------------------------------------------------------------------------
+7. LOAD AVERAGES
+--------------------------------------------------------------------------------
+1 minute         : 0.07
+5 minutes        : 0.28
+15 minutes       : 0.38
+
+What is load average?
+  Load average shows the average number of processes waiting to run.
+  - 1 minute  : short-term load (right now)
+  - 5 minutes : medium-term load
+  - 15 minutes: long-term trend
+  Example: on a 4-core CPU, a load of 4.0 means all cores are fully
+  busy. If load is higher than the number of cores, the system is
+  overloaded and processes are waiting in line.
+
+--------------------------------------------------------------------------------
+8. TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------------------------------------------------
+      PID COMMAND         %CPU %MEM
+     5600 ps               200  0.1
+     5601 head            50.0  0.2
+     3095 gnome-shell      9.2 14.7
+     5547 systemd-hostnam  8.7  0.2
+     5239 ptyxis           8.0 13.0
+
+--------------------------------------------------------------------------------
+9. TOP 5 RAM CONSUMING PROCESSES
+--------------------------------------------------------------------------------
+      PID COMMAND         %CPU %MEM
+     3095 gnome-shell      9.2 14.7
+     5239 ptyxis           8.0 13.0
+     5060 nautilus         1.9  8.7
+     4106 mutter-x11-fram  0.1  3.7
+     4674 gjs              0.5  2.7
+
+--------------------------------------------------------------------------------
+10. OVERALL SYSTEM HEALTH
+--------------------------------------------------------------------------------
+Overall status   : NORMAL
+Rule             : overall status = the WORST status among CPU, RAM and Disk.
+
+--------------------------------------------------------------------------------
+11. WARNINGS
+--------------------------------------------------------------------------------
+  None. No warnings detected.
+
+--------------------------------------------------------------------------------
+12. RECOMMENDATIONS
+--------------------------------------------------------------------------------
+  [1] All monitored resources are within normal limits. Keep monitoring regularly.
+
+================================================================================
+                              END OF REPORT
+================================================================================
